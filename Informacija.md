@@ -18,6 +18,8 @@ Online paskaitų įrašai:
 
 [11 paskaita - Virtualios aplinkos, paleidžiamieji failai](https://youtu.be/IVoWFFFgWcc)
 
+[12 paskaita - Duomenų bazės 1 dalis](https://youtu.be/d8Wp3tdsbjg)
+
 ***
 
 Paskaitų kalendorius:
