@@ -1,4 +1,4 @@
-[Naujausia online paskaita](https://zoom.us/j/400061407?pwd=N2wrZGt1NkhrQVVKbWoyWFZwRlMwZz09)
+[Naujausia online paskaita](https://zoom.us/j/439916357?pwd=TUtyQWxvTEFkR0V1bEhRaEowTm9qUT09)
 
 ***
 Paskaitų medžiaga:
