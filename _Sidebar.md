@@ -46,3 +46,11 @@
 ## 14 pamoka
 [Duomenų analizė, vizualizacija](https://github.com/DonatasNoreika/python1lygis/blob/master/pandas/Duomen%C5%B3_analiz%C4%97_vizualizacija.ipynb)
 
+## 15 pamoka
+[Loginimas](https://github.com/DonatasNoreika/python1lygis/wiki/Loginimas)
+
+## 16 pamoka
+[WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
+
+## 17 pamoka
+[Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
