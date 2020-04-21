@@ -56,4 +56,5 @@
 [Informacijos traukimas iš interneto](https://github.com/DonatasNoreika/Python-pamokos/wiki/Web-Scraping)
 
 [El. laiško siuntimas](https://github.com/robotautas/kursas/wiki/Email)
+
 [El. laiško siuntimo užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
