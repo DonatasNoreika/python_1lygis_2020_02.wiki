@@ -61,3 +61,9 @@
 
 ## 18 pamoka
 [UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
+
+## 19 pamoka
+[Versijų valdymo sistemos (GIT)](https://github.com/DonatasNoreika/python1lygis/wiki/Versij%C5%B3-valdymo-sistemos-(GIT))
+
+## 20 pamoka
+Sukurtų programų pristatymas, pabaiga
