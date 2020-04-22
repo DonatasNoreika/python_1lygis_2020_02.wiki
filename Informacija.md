@@ -23,6 +23,7 @@ Online paskaitų įrašai:
 [13 paskaita - Duomenų bazės 2 - SQLAlchemy ORM](https://youtu.be/kWOW9LLT_IM)
 
 
+https://youtu.be/a9osjHLlL3o
 
 ***
 
