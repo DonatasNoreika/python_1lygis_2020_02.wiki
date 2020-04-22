@@ -20,6 +20,10 @@ Online paskaitų įrašai:
 
 [12 paskaita - Duomenų bazės 1 dalis](https://youtu.be/d8Wp3tdsbjg)
 
+[13 paskaita - Duomenų bazės 2 - SQLAlchemy ORM](https://youtu.be/kWOW9LLT_IM)
+
+
+
 ***
 
 Paskaitų kalendorius:
