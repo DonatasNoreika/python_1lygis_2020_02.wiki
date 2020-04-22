@@ -30,6 +30,8 @@ Online paskaitų įrašai:
 
 [17 paskaita - Informacijos traukimas iš interneto (web scraping)](https://youtu.be/Bf5_Fvcx0KA)
 
+[17 paskaita - El. laiškų siuntimas](https://youtu.be/7eqM2tFof0A)
+
 ***
 
 Paskaitų kalendorius:
