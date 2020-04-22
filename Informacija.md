@@ -24,9 +24,11 @@ Online paskaitų įrašai:
 
 [14 paskaita - Duomenų analizė, vizualizacija](https://youtu.be/a9osjHLlL3o)
 
-[15 paskaita - WEB vartotojo sąsajos kūrimas (su Flask)](https://youtu.be/xDOjuc5euzM)
+[15 paskaita - Loginimas](https://youtu.be/6-RJkMS0c40)
 
-[16 paskaita - WEB vartotojo sąsajos kūrimas (su Flask)](https://youtu.be/xDOjuc5euzM)
+[16 paskaita - WEB vartotojo sąsajos kūrimas (su Flask), API](https://youtu.be/xDOjuc5euzM)
+
+[17 paskaita - Informacijos traukimas iš interneto (web scraping)](https://youtu.be/Bf5_Fvcx0KA)
 
 ***
 
