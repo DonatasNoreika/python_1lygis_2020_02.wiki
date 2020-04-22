@@ -58,3 +58,6 @@
 [El. laiško siuntimas](https://github.com/robotautas/kursas/wiki/Email)
 
 [El. laiško siuntimo užduotys](https://github.com/robotautas/kursas/wiki/Email-u%C5%BEduotys)
+
+## 18 pamoka
+[UNIT testų kūrimas](https://github.com/DonatasNoreika/python1lygis/wiki/UNIT-test%C5%B3-k%C5%ABrimas)
