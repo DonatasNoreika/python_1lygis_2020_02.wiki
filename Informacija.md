@@ -32,6 +32,8 @@ Online paskaitų įrašai:
 
 [17 paskaita - El. laiškų siuntimas](https://youtu.be/7eqM2tFof0A)
 
+[18 paskaita - UNIT testų kūrimas, Grafikai (Seaborn)](https://youtu.be/u8fdfFbdk60)
+
 ***
 
 Paskaitų kalendorius:
