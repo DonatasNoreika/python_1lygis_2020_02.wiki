@@ -35,6 +35,8 @@ Online paskaitų įrašai:
 
 [18 paskaita - UNIT testų kūrimas, Grafikai (Seaborn)](https://youtu.be/u8fdfFbdk60)
 
+[19 paskaita - TESTAS (nebuvo filmuotas), GIT, RegEx (Seaborn)](https://youtu.be/TvMM49oIwLc)
+
 ***
 
 Paskaitų kalendorius:
