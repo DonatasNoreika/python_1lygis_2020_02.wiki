@@ -34,6 +34,8 @@ Online paskaitų įrašai:
 
 [19 paskaita - TESTAS (nebuvo filmuotas), GIT, RegEx](https://youtu.be/TvMM49oIwLc)
 
+[20 paskaita - savarankiškų darbų pristatymas, paskutinė paskaita](https://youtu.be/VYM0vTM8p9U)
+
 ***
 
 Paskaitų kalendorius:
